@@ -2,7 +2,7 @@ name: Deploy site to Cloudflare
 
 # Replaces the Netlify build. The build steps mirror netlify.toml [build].
 # Site settings stay in netlify.toml [build.environment], read by obsidian-zola-plus env.py.
-# kitshn 2 deploys the built site to www.yarden-zamir.com and the CV to cv.yarden-zamir.com (two apps, K-804).
+# kitshn deploys the built site to www.yarden-zamir.com and the CV to cv.yarden-zamir.com (two apps, K-804).
 on:
   push:
     branches: [main]
@@ -74,7 +74,7 @@ jobs:
   kitshn:
     needs: build
     if: ${{ !cancelled() && !failure() }}
-    uses: Yarden-zamir/kitshn/.github/workflows/kitshn2-deploy.yml@main
+    uses: Yarden-zamir/kitshn/.github/workflows/kitshn-deploy.yml@main
     with:
       artifact: public
       artifact-path: public
