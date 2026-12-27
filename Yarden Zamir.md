@@ -20,5 +20,5 @@ Here's a few **I**s 👇
 - I like pipes
 
 <a href="https://github.com/Yarden-zamir">
-  <img align="center" src="https://github-stats.yarden-zamir.com/api?username=Yarden-zamir&theme=calm&count_private=true&show_icons=true&border_radius=20&card_width=22" />
+  <img align="center" alt="A receipt with my GitHub numbers" src="https://raw.githubusercontent.com/Yarden-zamir/Yarden-zamir/main/profile/img/receipt-light.svg" />
 </a>  
